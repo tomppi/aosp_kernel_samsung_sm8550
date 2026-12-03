@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Checkout the repository
@@ -22,7 +22,7 @@ jobs:
             bc bison build-essential curl flex \
             g++-multilib gcc-multilib git gnupg \
             lib32readline-dev lib32z1-dev \
-            libelf-dev liblz4-tool libssl-dev \
+            libelf-dev libssl-dev \
             lzop zlib1g-dev pahole dwarves cpio zip unzip wget \
             python3 python-is-python3 tar perl lz4 jq
 
